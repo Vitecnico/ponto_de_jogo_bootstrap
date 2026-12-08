@@ -1,0 +1,75 @@
+:root {
+    --bs-body-bg: #f5f5ee;
+    --bs-body-color: #1d3028;
+    --bs-secondary-color: #4e6258;
+}
+
+.limite {
+    max-width: 68rem;
+}
+
+.topo {
+    background: #fff;
+    border-bottom: 1px solid #dce3d9;
+}
+
+.marca {
+    color: #1d3028;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.marca:hover {
+    color: #23604a;
+}
+
+.filtro {
+    width: min(100%, 14rem);
+}
+
+.card-jogo {
+    --bs-card-bg: #fff;
+    --bs-card-border-color: #dce3d9;
+    --bs-card-border-radius: 1rem;
+    border-top: 4px solid #3e7957;
+}
+
+.card-jogo[data-categoria="Cooperativo"] {
+    border-top-color: #a15b35;
+}
+
+.categoria {
+    align-self: flex-start;
+    width: max-content;
+    background: #e6f0e6;
+    color: #254b39;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+[data-categoria="Cooperativo"] .categoria {
+    background: #f8eadc;
+    color: #774323;
+}
+
+.btn-jogo {
+    --bs-btn-padding-y: 0.55rem;
+    --bs-btn-color: #fff;
+    --bs-btn-bg: #286047;
+    --bs-btn-border-color: #286047;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #204e39;
+    --bs-btn-hover-border-color: #204e39;
+    --bs-btn-focus-shadow-rgb: 40, 96, 71;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #193e2d;
+    --bs-btn-active-border-color: #193e2d;
+}
+
+.painel-detalhe {
+    max-width: 42rem;
+}
+
+.estado:empty {
+    margin: 0;
+}

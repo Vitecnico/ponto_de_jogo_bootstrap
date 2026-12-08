@@ -1,0 +1,23 @@
+[
+    {
+        "id": "cores-do-jardim",
+        "nome": "Cores do Jardim",
+        "categoria": "Estratégia",
+        "jogadores": "2 a 4",
+        "duracao": 30
+    },
+    {
+        "id": "farol-em-equipe",
+        "nome": "Farol em Equipe",
+        "categoria": "Cooperativo",
+        "jogadores": "2 a 5",
+        "duracao": 40
+    },
+    {
+        "id": "feira-de-domingo",
+        "nome": "Feira de Domingo",
+        "categoria": "Estratégia",
+        "jogadores": "2 a 4",
+        "duracao": 25
+    }
+]

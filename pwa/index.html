@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1d4936">
+    <title>Ponto de Jogo</title>
+    <link rel="manifest" href="./manifest.json">
+    <link rel="icon" href="./imagens/icone192.png" type="image/png">
+    <link rel="apple-touch-icon" href="./imagens/icone192.png">
+    <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="../comum/estilos.css">
+    <script defer src="../vendor/axios.min.js"></script>
+    <script defer src="../ws/dados.js"></script>
+    <script defer src="../comum/catalogo.js"></script>
+    <script defer src="./script.js"></script>
+</head>
+<body>
+    <header class="topo">
+        <div class="container limite d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
+            <a class="marca d-inline-flex align-items-center gap-2" href="#">
+                <img src="../pwa/imagens/icone192.png" width="36" height="36" class="rounded-3" alt="">
+                Ponto de Jogo
+            </a>
+            <button id="instalar" class="btn btn-jogo" type="button" hidden>Instalar app</button>
+        </div>
+    </header>
+    <main class="container limite py-4 py-md-5">
+        <section id="tela-lista" aria-labelledby="titulo-catalogo">
+            <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+                <h1 id="titulo-catalogo" class="mb-0">Jogos de tabuleiro</h1>
+                <div class="filtro">
+                    <label class="form-label fw-semibold" for="categoria">Categoria</label>
+                    <select class="form-select" id="categoria" disabled>
+                        <option value="">Todas</option>
+                        <option>Estratégia</option>
+                        <option>Cooperativo</option>
+                    </select>
+                </div>
+            </div>
+            <p id="estado-lista" class="estado text-body-secondary" role="status">Carregando jogos…</p>
+            <button id="recarregar" class="btn btn-outline-secondary mb-3" type="button" hidden>Tentar novamente</button>
+            <div id="jogos" class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3"></div>
+        </section>
+        <section id="tela-detalhe" aria-labelledby="titulo-jogo" hidden>
+            <a class="btn btn-outline-secondary mb-3" href="#">← Voltar ao catálogo</a>
+            <article id="painel-jogo" class="card card-jogo painel-detalhe">
+                <div class="card-body p-4">
+                    <p id="categoria-jogo" class="categoria rounded-pill px-3 py-1 mb-3" hidden></p>
+                    <h1 id="titulo-jogo" tabindex="-1"></h1>
+                    <p id="resumo-jogo" class="estado text-body-secondary"></p>
+                    <p id="estado-jogo" class="estado" role="status"></p>
+                    <div id="sobre-jogo" hidden>
+                        <p id="descricao-jogo"></p>
+                        <p id="idade-jogo" class="mb-0 fw-semibold"></p>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
